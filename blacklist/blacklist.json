@@ -1,3 +1,11 @@
 {
-  "entries": []
+  "entries": [
+    {
+      "governor_id": 441071234,
+      "name": "B0B",
+      "reason": null,
+      "added_at": "2026-12-19T18:10:57.962247+00:00",
+      "added_by": "1264106571659739178"
+    }
+  ]
 }
